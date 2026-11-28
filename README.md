@@ -4,10 +4,6 @@
 
 PT-BR | EN<br>
 Análise e Desenvolvimento de Sistemas (FIAP) | Systems Analysis and Development (FIAP)<br>
-Desenvolvendo minha Fintech | I am currently building a fintech startup
-
-
-
 
 #  GitHub Stats:
 ![](https://streak-stats.demolab.com/?user=V1ctorG0mes&theme=bear&hide_border=true)
